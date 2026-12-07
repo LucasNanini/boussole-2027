@@ -1,0 +1,5576 @@
+{
+ "semaine": "2026-W49",
+ "du": "2026-11-30",
+ "au": "2026-12-06",
+ "statut": "brouillon",
+ "suivis": [
+  "attal",
+  "glucksmann",
+  "le-pen",
+  "lisnard",
+  "melenchon",
+  "philippe",
+  "retailleau",
+  "roussel",
+  "tondelier",
+  "zemmour",
+  "riner",
+  "polony",
+  "arthaud",
+  "batho",
+  "bouamrane",
+  "branco",
+  "durif",
+  "kazib",
+  "philippot"
+ ],
+ "mots_campagne": [
+  {
+   "mot": "droit",
+   "n": 23,
+   "qui": [
+    {
+     "id": "arthaud",
+     "n": 6
+    },
+    {
+     "id": "zemmour",
+     "n": 5
+    },
+    {
+     "id": "melenchon",
+     "n": 4
+    },
+    {
+     "id": "kazib",
+     "n": 3
+    },
+    {
+     "id": "philippe",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "mot": "euros",
+   "n": 21,
+   "qui": [
+    {
+     "id": "attal",
+     "n": 16
+    },
+    {
+     "id": "glucksmann",
+     "n": 2
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "gauche",
+   "n": 17,
+   "qui": [
+    {
+     "id": "roussel",
+     "n": 7
+    },
+    {
+     "id": "zemmour",
+     "n": 4
+    },
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "tondelier",
+     "n": 2
+    },
+    {
+     "id": "lisnard",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "état",
+   "n": 10,
+   "qui": [
+    {
+     "id": "attal",
+     "n": 4
+    },
+    {
+     "id": "roussel",
+     "n": 2
+    },
+    {
+     "id": "riner",
+     "n": 2
+    },
+    {
+     "id": "melenchon",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "salaire",
+   "n": 10,
+   "qui": [
+    {
+     "id": "arthaud",
+     "n": 3
+    },
+    {
+     "id": "attal",
+     "n": 2
+    },
+    {
+     "id": "polony",
+     "n": 2
+    },
+    {
+     "id": "kazib",
+     "n": 2
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "retraites",
+   "n": 9,
+   "qui": [
+    {
+     "id": "attal",
+     "n": 6
+    },
+    {
+     "id": "arthaud",
+     "n": 2
+    },
+    {
+     "id": "polony",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "ukraine",
+   "n": 9,
+   "qui": [
+    {
+     "id": "riner",
+     "n": 6
+    },
+    {
+     "id": "glucksmann",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "mot": "peuple",
+   "n": 9,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 4
+    },
+    {
+     "id": "zemmour",
+     "n": 2
+    },
+    {
+     "id": "polony",
+     "n": 1
+    },
+    {
+     "id": "branco",
+     "n": 1
+    },
+    {
+     "id": "philippot",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "violence",
+   "n": 8,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 4
+    },
+    {
+     "id": "zemmour",
+     "n": 2
+    },
+    {
+     "id": "le-pen",
+     "n": 1
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "propose",
+   "n": 8,
+   "qui": [
+    {
+     "id": "zemmour",
+     "n": 3
+    },
+    {
+     "id": "polony",
+     "n": 2
+    },
+    {
+     "id": "melenchon",
+     "n": 1
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    },
+    {
+     "id": "kazib",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "santé",
+   "n": 8,
+   "qui": [
+    {
+     "id": "polony",
+     "n": 3
+    },
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "melenchon",
+     "n": 1
+    },
+    {
+     "id": "philippe",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "médecins",
+   "n": 8,
+   "qui": [
+    {
+     "id": "polony",
+     "n": 5
+    },
+    {
+     "id": "retailleau",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "mot": "enfants",
+   "n": 7,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "attal",
+     "n": 1
+    },
+    {
+     "id": "melenchon",
+     "n": 1
+    },
+    {
+     "id": "tondelier",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "compte",
+   "n": 7,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 4
+    },
+    {
+     "id": "attal",
+     "n": 2
+    },
+    {
+     "id": "philippe",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "national",
+   "n": 7,
+   "qui": [
+    {
+     "id": "glucksmann",
+     "n": 2
+    },
+    {
+     "id": "roussel",
+     "n": 2
+    },
+    {
+     "id": "philippe",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "justice",
+   "n": 7,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 4
+    },
+    {
+     "id": "glucksmann",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "extrême",
+   "n": 7,
+   "qui": [
+    {
+     "id": "kazib",
+     "n": 3
+    },
+    {
+     "id": "lisnard",
+     "n": 1
+    },
+    {
+     "id": "philippe",
+     "n": 1
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "urgence",
+   "n": 7,
+   "qui": [
+    {
+     "id": "polony",
+     "n": 5
+    },
+    {
+     "id": "retailleau",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "travailleurs",
+   "n": 6,
+   "qui": [
+    {
+     "id": "arthaud",
+     "n": 5
+    },
+    {
+     "id": "attal",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "système",
+   "n": 6,
+   "qui": [
+    {
+     "id": "attal",
+     "n": 2
+    },
+    {
+     "id": "melenchon",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    },
+    {
+     "id": "branco",
+     "n": 1
+    },
+    {
+     "id": "kazib",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "moyens",
+   "n": 6,
+   "qui": [
+    {
+     "id": "polony",
+     "n": 2
+    },
+    {
+     "id": "attal",
+     "n": 1
+    },
+    {
+     "id": "melenchon",
+     "n": 1
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "publics",
+   "n": 6,
+   "qui": [
+    {
+     "id": "zemmour",
+     "n": 2
+    },
+    {
+     "id": "polony",
+     "n": 2
+    },
+    {
+     "id": "glucksmann",
+     "n": 1
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "seule",
+   "n": 6,
+   "qui": [
+    {
+     "id": "zemmour",
+     "n": 2
+    },
+    {
+     "id": "polony",
+     "n": 2
+    },
+    {
+     "id": "glucksmann",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "rassemblement",
+   "n": 6,
+   "qui": [
+    {
+     "id": "glucksmann",
+     "n": 2
+    },
+    {
+     "id": "philippe",
+     "n": 2
+    },
+    {
+     "id": "roussel",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "mot": "demande",
+   "n": 6,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 4
+    },
+    {
+     "id": "melenchon",
+     "n": 1
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "centres",
+   "n": 6,
+   "qui": [
+    {
+     "id": "polony",
+     "n": 3
+    },
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "philippe",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "extrême droite",
+   "n": 6,
+   "qui": [
+    {
+     "id": "kazib",
+     "n": 3
+    },
+    {
+     "id": "philippe",
+     "n": 1
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "terrorisme",
+   "n": 6,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 4
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "union",
+   "n": 6,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "tondelier",
+     "n": 2
+    },
+    {
+     "id": "zemmour",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "mot": "travail",
+   "n": 6,
+   "qui": [
+    {
+     "id": "arthaud",
+     "n": 3
+    },
+    {
+     "id": "roussel",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    },
+    {
+     "id": "kazib",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "territoire",
+   "n": 6,
+   "qui": [
+    {
+     "id": "zemmour",
+     "n": 3
+    },
+    {
+     "id": "polony",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "mot": "avenir",
+   "n": 5,
+   "qui": [
+    {
+     "id": "riner",
+     "n": 2
+    },
+    {
+     "id": "attal",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    },
+    {
+     "id": "kazib",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "chine",
+   "n": 5,
+   "qui": [
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "attal",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "modèle",
+   "n": 5,
+   "qui": [
+    {
+     "id": "attal",
+     "n": 3
+    },
+    {
+     "id": "philippe",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "commencé",
+   "n": 5,
+   "qui": [
+    {
+     "id": "attal",
+     "n": 2
+    },
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "tondelier",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "augmenté",
+   "n": 5,
+   "qui": [
+    {
+     "id": "attal",
+     "n": 2
+    },
+    {
+     "id": "zemmour",
+     "n": 2
+    },
+    {
+     "id": "kazib",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "démocratie",
+   "n": 5,
+   "qui": [
+    {
+     "id": "glucksmann",
+     "n": 2
+    },
+    {
+     "id": "le-pen",
+     "n": 1
+    },
+    {
+     "id": "lisnard",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "destin",
+   "n": 5,
+   "qui": [
+    {
+     "id": "glucksmann",
+     "n": 2
+    },
+    {
+     "id": "retailleau",
+     "n": 2
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "prise",
+   "n": 5,
+   "qui": [
+    {
+     "id": "zemmour",
+     "n": 2
+    },
+    {
+     "id": "glucksmann",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    },
+    {
+     "id": "arthaud",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "mot": "europe",
+   "n": 5,
+   "qui": [
+    {
+     "id": "philippe",
+     "n": 2
+    },
+    {
+     "id": "glucksmann",
+     "n": 1
+    },
+    {
+     "id": "zemmour",
+     "n": 1
+    },
+    {
+     "id": "polony",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "genere_le": "2026-12-07T05:53:08.661Z",
+ "candidats": {
+  "attal": {
+   "nb_videos": 5,
+   "themes": {
+    "pouvoir-achat": 10.5,
+    "sante": 0,
+    "travail": 30,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 4.1,
+    "education": 17,
+    "logement": 5.7,
+    "finances": 7.1,
+    "international": 11,
+    "democratie": 7.3,
+    "campagne": 7.3
+   },
+   "citations": [
+    {
+     "texte": "Avec moi, chaque enfant qui naît en France aura 1000 euros le jour même de sa naissance, bloqué.",
+     "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgfukw5qTlD/thumbnail.webp"
+    },
+    {
+     "texte": "Vous donnez 30 milliards d'euros Mistral, ils vous font le modèle Fable 5 d'Anthropique. C'est une question de capitaux.",
+     "url": "https://www.tiktok.com/@gabriel_attal/video/7715512825786944807",
+     "plateforme": "tiktok",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715512825786944807/thumbnail.webp"
+    },
+    {
+     "texte": "Et chaque année, lors d'une journée de référendum avec les Français, Camille décide des grandes questions du pays.",
+     "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+     "plateforme": "tiktok",
+     "date": "2026-12-02",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714653451816389921/thumbnail.webp"
+    },
+    {
+     "texte": "La retraite par répartition restera la base, la capitalisation, ça sera un bonus.",
+     "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgfukw5qTlD/thumbnail.webp"
+    },
+    {
+     "texte": "Plus d'argent à la fin du mois, une école qui fait réussir chacun, une voix qui compte.",
+     "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+     "plateforme": "instagram",
+     "date": "2026-12-02",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgcWfnhoaYH/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "euros",
+     "n": 16,
+     "score": 3.3,
+     "extraits": [
+      {
+       "texte": "Plus sérieusement, 1000 euros pour chaque bébé, c'est ma proposition pour préparer l'avenir de nos retraites.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Avec moi, chaque enfant qui naît en France aura 1000 euros le jour même de sa naissance, bloqué.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "camille",
+     "n": 6,
+     "score": 4.77,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et chaque année, lors d'une journée de référendum avec les Français, Camille décide des grandes questions du pays.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "mistral",
+     "n": 4,
+     "score": 4.4,
+     "extraits": [
+      {
+       "texte": "Madame Le Pen, est-ce que vous savez quel est le montant de la dernière levée de Mistral ?",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Vous donnez 30 milliards d'euros Mistral, ils vous font le modèle Fable 5 dans Tropique.",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "naissance",
+     "n": 3,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "Avec moi, chaque enfant qui naît en France aura 1000 euros le jour même de sa naissance, bloqué.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Les 1000 euros placés par l'État à sa naissance ont fructifié toute sa vie.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "levée",
+     "n": 3,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "Madame Le Pen, est-ce que vous savez quel est le montant de la dernière levée de Mistral ?",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Combien a levé Anthropique pour faire le modèle Fable 5 ?",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "modèle fable",
+     "n": 3,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "Combien a levé Anthropique pour faire le modèle Fable 5 ?",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Vous donnez 30 milliards d'euros Mistral, ils vous font le modèle Fable 5 dans Tropique.",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "retraites",
+     "n": 6,
+     "score": 2.82,
+     "extraits": [
+      {
+       "texte": "Plus sérieusement, 1000 euros pour chaque bébé, c'est ma proposition pour préparer l'avenir de nos retraites.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Aujourd'hui pour nos retraites, tous ceux qui travaillent payent les pensions des retraités.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "bébé",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Plus sérieusement, 1000 euros pour chaque bébé, c'est ma proposition pour préparer l'avenir de nos retraites.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "1000 euros pour chaque bébé aujourd'hui, c'est une retraite bien plus confortable demain.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "états-unis",
+     "n": 2,
+     "score": 3.81,
+     "extraits": []
+    },
+    {
+     "mot": "anthropique",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Combien a levé Anthropique pour faire le modèle Fable 5 ?",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Vous donnez 30 milliards d'euros Mistral, ils vous font le modèle Fable 5 d'Anthropique.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7715512825786944807",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "euros mistral",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Plus sérieusement, 1000 euros pour chaque bébé, c'est ma proposition pour préparer l'avenir de nos retraites.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Avec moi, chaque enfant qui naît en France aura 1000 euros le jour même de sa naissance, bloqué.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "capitaux",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "C'est une question de capitaux.",
+       "url": "https://www.instagram.com/reel/DgiT4DUqAnz/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "C'est une question de capitaux.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7715512825786944807",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "état dépose",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Il va nous donner les moyens de rivaliser enfin avec la Chine et les États-Unis, parce qu'aux États-Unis, ils ont ce système.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "l'État dépose 1000 euros sur un compte à son nom.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "maîtresse",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "C'est sa maîtresse qui commence à lui apprendre à lire.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "C'est sa maîtresse qui commence à lui apprendre à lire.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "gagne désormais",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Elle gagne désormais 200 euros de plus par mois, et jusqu'à 500 en milieu de carrière.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Elle gagne désormais 200 euros de plus par mois, et jusqu'à 500 en milieu de carrière.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "milieu",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Elle gagne désormais 200 euros de plus par mois, et jusqu'à 500 en milieu de carrière.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Elle gagne désormais 200 euros de plus par mois, et jusqu'à 500 en milieu de carrière.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "carrière",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Elle gagne désormais 200 euros de plus par mois, et jusqu'à 500 en milieu de carrière.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Elle gagne désormais 200 euros de plus par mois, et jusqu'à 500 en milieu de carrière.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "pension alimentaire",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Aujourd'hui pour nos retraites, tous ceux qui travaillent payent les pensions des retraités.",
+       "url": "https://www.instagram.com/reel/Dgfukw5qTlD/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Mais la pension alimentaire arrive automatiquement chaque mois, sans un centime d'impôt.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "alimentaire arrive",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Mais la pension alimentaire arrive automatiquement chaque mois, sans un centime d'impôt.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Mais la pension alimentaire arrive automatiquement chaque mois, sans un centime d'impôt.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "arrive automatiquement",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Mais la pension alimentaire arrive automatiquement chaque mois, sans un centime d'impôt.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Mais la pension alimentaire arrive automatiquement chaque mois, sans un centime d'impôt.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "impôt",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Mais la pension alimentaire arrive automatiquement chaque mois, sans un centime d'impôt.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Mais la pension alimentaire arrive automatiquement chaque mois, sans un centime d'impôt.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "collège camille",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "camille progresse",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et chaque année, lors d'une journée de référendum avec les Français, Camille décide des grandes questions du pays.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "progresse apprend",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "rythme",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "groupes",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "mathématiques",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "journée",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Et chaque année, lors d'une journée de référendum avec les Français, Camille décide des grandes questions du pays.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et chaque année, lors d'une journée de référendum avec les Français, Camille décide des grandes questions du pays.",
+       "url": "https://www.instagram.com/reel/DgcWfnhoaYH/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "camille décide",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et chaque année, lors d'une journée de référendum avec les Français, Camille décide des grandes questions du pays.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "camille devient",
+     "n": 2,
+     "score": 3.81,
+     "extraits": [
+      {
+       "texte": "Au collège, Camille progresse, apprend à son rythme, en petits groupes, en français et en mathématiques.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et chaque année, lors d'une journée de référendum avec les Français, Camille décide des grandes questions du pays.",
+       "url": "https://www.tiktok.com/@gabriel_attal/video/7714653451816389921",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    }
+   ]
+  },
+  "glucksmann": {
+   "nb_videos": 3,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 61.3,
+    "democratie": 18.9,
+    "campagne": 19.8
+   },
+   "citations": [
+    {
+     "texte": "Il y a 210 milliards d'euros d'avoir public russe qui sont actuellement gelés dans nos banques. Pourquoi nous ne les saisissons pas pour les affecter à l'aide à l'Ukraine ?",
+     "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgXLuESIIMs/thumbnail.webp"
+    },
+    {
+     "texte": "Je pense qu'on est dans l'époque des cris et qu'on a besoin, nous, de réflexion.",
+     "url": "https://www.instagram.com/reel/DgYUxM0IDgS/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYUxM0IDgS/thumbnail.webp"
+    },
+    {
+     "texte": "Le Rassemblement National au pouvoir déconstruira l'état de droit.",
+     "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DghHlagvzpe/thumbnail.webp"
+    },
+    {
+     "texte": "Mais en réalité, elle se couche devant Vladimir Poutine et Donald Trump.",
+     "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgXLuESIIMs/thumbnail.webp"
+    },
+    {
+     "texte": "la seule manière pour la France de résister à ces empires, d'avoir un destin libre, c'est de construire cette puissance européenne.",
+     "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DghHlagvzpe/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "aide",
+     "n": 3,
+     "score": 5.02,
+     "extraits": [
+      {
+       "texte": "Marine Le Pen a confirmé que si elle était élue, elle arrêterait l'aide de la France à l'Ukraine.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Pourquoi nous ne les saisissons pas pour les affecter à l'aide à l'Ukraine ?",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "trump",
+     "n": 2,
+     "score": 4.69,
+     "extraits": [
+      {
+       "texte": "Mais en réalité, elle se couche devant Vladimir Poutine et Donald Trump.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "moi, je ne vais pas me transformer en Trump.",
+       "url": "https://www.instagram.com/reel/DgYUxM0IDgS/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "russe",
+     "n": 2,
+     "score": 4.69,
+     "extraits": [
+      {
+       "texte": "Si la résistance ukrainienne perd contre l'armée russe, on aura la guerre sur le sol européen.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il y a 210 milliards d'euros d'avoir public russe qui sont actuellement gelés dans nos banques.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "empire",
+     "n": 2,
+     "score": 4.69,
+     "extraits": [
+      {
+       "texte": "Être une serpillère à empire.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "la seule manière pour la France de résister à ces empires, d'avoir un destin libre, c'est de construire cette puissance européenne.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "déconstruira",
+     "n": 2,
+     "score": 4.69,
+     "extraits": [
+      {
+       "texte": "Le Rassemblement National déconstruira l'Europe.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Le Rassemblement National au pouvoir déconstruira l'état de droit.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "marine",
+     "n": 2,
+     "score": 3.59,
+     "extraits": [
+      {
+       "texte": "Marine Le Pen a confirmé que si elle était élue, elle arrêterait l'aide de la France à l'Ukraine.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Marine Le Pen veut déjà arrêter l'aide à l'Ukraine dès sa prise de pouvoir",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "ukraine",
+     "n": 3,
+     "score": 2.46,
+     "extraits": [
+      {
+       "texte": "Marine Le Pen a confirmé que si elle était élue, elle arrêterait l'aide de la France à l'Ukraine.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Si la résistance ukrainienne perd contre l'armée russe, on aura la guerre sur le sol européen.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "rassemblement national",
+     "n": 2,
+     "score": 3.08,
+     "extraits": [
+      {
+       "texte": "Le Rassemblement National déconstruira l'Europe.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Le Rassemblement National au pouvoir déconstruira l'état de droit.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "démocratie",
+     "n": 2,
+     "score": 2.74,
+     "extraits": [
+      {
+       "texte": "Je pense que ça abîme la démocratie.",
+       "url": "https://www.instagram.com/reel/DgYUxM0IDgS/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "C'est la bascule dans ce qu'on a appelé la démocratie illibérale et l'autoritarisme.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "destin",
+     "n": 2,
+     "score": 2.74,
+     "extraits": [
+      {
+       "texte": "Parce que ce sera ça le destin.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "la seule manière pour la France de résister à ces empires, d'avoir un destin libre, c'est de construire cette puissance européenne.",
+       "url": "https://www.instagram.com/reel/DghHlagvzpe/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "euros",
+     "n": 2,
+     "score": 1.02,
+     "extraits": [
+      {
+       "texte": "Si la résistance ukrainienne perd contre l'armée russe, on aura la guerre sur le sol européen.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il y a 210 milliards d'euros d'avoir public russe qui sont actuellement gelés dans nos banques.",
+       "url": "https://www.instagram.com/reel/DgXLuESIIMs/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "le-pen": {
+   "nb_videos": 1,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 71,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 0,
+    "democratie": 0,
+    "campagne": 29
+   },
+   "citations": [
+    {
+     "texte": "Il y a une bande d'extrême-gauche qui pourrit la vie des braves gens en toutes circonstances parce qu'ils sont sectaires",
+     "url": "https://www.tiktok.com/@mlp.officiel/video/7714071474042080545",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714071474042080545/thumbnail.webp"
+    },
+    {
+     "texte": "Ce n'est pas un affrontement, c'est une agression, c'est une attaque unilatérale.",
+     "url": "https://www.tiktok.com/@mlp.officiel/video/7714071474042080545",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714071474042080545/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "affrontement",
+     "n": 3,
+     "score": 6.11,
+     "extraits": [
+      {
+       "texte": "Donc ça ne s'appelle pas des affrontements.",
+       "url": "https://www.tiktok.com/@mlp.officiel/video/7714071474042080545",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ce n'est pas un affrontement, c'est une agression, c'est une attaque unilatérale.",
+       "url": "https://www.tiktok.com/@mlp.officiel/video/7714071474042080545",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "bandes",
+     "n": 3,
+     "score": 6.11,
+     "extraits": [
+      {
+       "texte": "Un affrontement, c'est entre deux bandes.",
+       "url": "https://www.tiktok.com/@mlp.officiel/video/7714071474042080545",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Il y a une bande d'extrême-gauche qui pourrit la vie des braves gens en toutes circonstances parce qu'ils sont sectaires, parce qu'ils n'ont aucun respect de la démocratie, qu'il ne supporte pas […]",
+       "url": "https://www.tiktok.com/@mlp.officiel/video/7714071474042080545",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    }
+   ]
+  },
+  "lisnard": {
+   "nb_videos": 1,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 0,
+    "democratie": 47.3,
+    "campagne": 52.7
+   },
+   "citations": [
+    {
+     "texte": "Ça fait sourire tellement c'est délirant, mais je trouve que c'est très révélateur du caractère totalitaire de l'extrême-gauche",
+     "url": "https://www.instagram.com/reel/Dge02L3OR3U/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dge02L3OR3U/thumbnail.webp"
+    },
+    {
+     "texte": "Ils attisent une haine générationnelle et ils révèlent leur sectarisme absolu.",
+     "url": "https://www.instagram.com/reel/Dge02L3OR3U/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dge02L3OR3U/thumbnail.webp"
+    },
+    {
+     "texte": "Et c'est pourquoi il faut combattre l'extrême gauche qui est aujourd'hui une vraie menace sur notre démocratie.",
+     "url": "https://www.instagram.com/reel/Dge02L3OR3U/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dge02L3OR3U/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "délirant",
+     "n": 2,
+     "score": 5.74,
+     "extraits": [
+      {
+       "texte": "Ça fait sourire tellement c'est délirant, mais je trouve que c'est très révélateur du caractère totalitaire de l'extrême-gauche",
+       "url": "https://www.instagram.com/reel/Dge02L3OR3U/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Tout ça est complètement délirant.",
+       "url": "https://www.instagram.com/reel/Dge02L3OR3U/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "melenchon": {
+   "nb_videos": 4,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 15.3,
+    "travail": 0,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 32.1,
+    "logement": 0,
+    "finances": 0,
+    "international": 9.1,
+    "democratie": 20.7,
+    "campagne": 22.8
+   },
+   "citations": [
+    {
+     "texte": "Donc je crois que ce qui vient de se passer en Espagne est une catastrophe européenne.",
+     "url": "https://www.tiktok.com/@jlmelenchon/video/7714381502120742177",
+     "plateforme": "tiktok",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714381502120742177/thumbnail.webp"
+    },
+    {
+     "texte": "La grande société de l'entraide et de la solidarité, c'est nous qui allons la rétablir et la construire par la victoire électorale !",
+     "url": "https://www.tiktok.com/@jlmelenchon/video/7715900040023231777",
+     "plateforme": "tiktok",
+     "date": "2026-12-05",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715900040023231777/thumbnail.webp"
+    },
+    {
+     "texte": "C'est la raison pour laquelle le droit de vote à 16 ans est la meilleure des solutions que l'on puisse apporter à l'abandon de la jeunesse.",
+     "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+     "plateforme": "tiktok",
+     "date": "2026-12-05",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715893273193123111/thumbnail.webp"
+    },
+    {
+     "texte": "Or, la maladie ne répond pas à la loi de l'offre et de la demande, elle répond à la loi de la dissémination des microbes et rien d'autre.",
+     "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+     "plateforme": "tiktok",
+     "date": "2026-12-06",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7716082606139329825/thumbnail.webp"
+    },
+    {
+     "texte": "Tandis que l'école publique, tout le monde y a droit, quelle que soit sa classe sociale, quelle que soit son adresse",
+     "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+     "plateforme": "tiktok",
+     "date": "2026-12-06",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7716082606139329825/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "école",
+     "n": 4,
+     "score": 3.92,
+     "extraits": [
+      {
+       "texte": "Eh bien vous choisirez l'école de votre enfant.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+       "date": "2026-12-06",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et vous n'aurez pas l'école de votre choix, vous aurez l'école où on vous laissera entrer, ce qui n'est pas pareil.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+       "date": "2026-12-06",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "résistez résistez",
+     "n": 2,
+     "score": 4.43,
+     "extraits": [
+      {
+       "texte": "Résistez, résistez, résistez encore !",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715900040023231777",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "abandon",
+     "n": 2,
+     "score": 4.43,
+     "extraits": [
+      {
+       "texte": "C'est la raison pour laquelle le droit de vote à 16 ans est la meilleure des solutions que l'on puisse apporter à l'abandon de la jeunesse.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et au fait qu'ils ont transformé une classe d'âge en une classe sociale, en la vouant à la précarité, à l'abandon.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "classe sociale",
+     "n": 2,
+     "score": 4.43,
+     "extraits": [
+      {
+       "texte": "Et au fait qu'ils ont transformé une classe d'âge en une classe sociale, en la vouant à la précarité, à l'abandon.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Tandis que l'école publique, tout le monde y a droit, quelle que soit sa classe sociale, quelle que soit son adresse",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+       "date": "2026-12-06",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "assurance",
+     "n": 2,
+     "score": 4.43,
+     "extraits": [
+      {
+       "texte": "Lysnard, lui, veut carrément privatiser l'assurance maladie.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+       "date": "2026-12-06",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "maladie",
+     "n": 2,
+     "score": 4.43,
+     "extraits": [
+      {
+       "texte": "Lysnard, lui, veut carrément privatiser l'assurance maladie.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+       "date": "2026-12-06",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Or, la maladie ne répond pas à la loi de l'offre et de la demande, elle répond à la loi de la dissémination des microbes et rien d'autre.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+       "date": "2026-12-06",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "société",
+     "n": 2,
+     "score": 3.33,
+     "extraits": [
+      {
+       "texte": "La grande société de l'entraide et de la solidarité, c'est nous qui allons la rétablir et la construire par la victoire électorale !",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715900040023231777",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "quand la société est dans l'impasse, la meilleure des solutions, c'est de donner le pouvoir au plus grand nombre, pour qu'ils puissent dire ce qu'ils veulent et dans quelle direction il faut […]",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "vote",
+     "n": 2,
+     "score": 2.82,
+     "extraits": [
+      {
+       "texte": "Votée, votez contre eux, châtiez-les !",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715900040023231777",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "C'est la raison pour laquelle le droit de vote à 16 ans est la meilleure des solutions que l'on puisse apporter à l'abandon de la jeunesse.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "sociale",
+     "n": 2,
+     "score": 2.49,
+     "extraits": [
+      {
+       "texte": "Et au fait qu'ils ont transformé une classe d'âge en une classe sociale, en la vouant à la précarité, à l'abandon.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Le système de santé découpe dans la sécurité sociale.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7716082606139329825",
+       "date": "2026-12-06",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "droit",
+     "n": 4,
+     "score": 1.36,
+     "extraits": [
+      {
+       "texte": "surtout même que la droite, et peut-être à elle surtout, je vais m'adresser, ne faites pas ça, ne recommencez pas à faire revenir des gens qu'on a eu tant de mal à […]",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7714381502120742177",
+       "date": "2026-12-01",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "C'est la raison pour laquelle le droit de vote à 16 ans est la meilleure des solutions que l'on puisse apporter à l'abandon de la jeunesse.",
+       "url": "https://www.tiktok.com/@jlmelenchon/video/7715893273193123111",
+       "date": "2026-12-05",
+       "plateforme": "tiktok"
+      }
+     ]
+    }
+   ]
+  },
+  "philippe": {
+   "nb_videos": 4,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 3.9,
+    "education": 0,
+    "logement": 0,
+    "finances": 8.2,
+    "international": 28.5,
+    "democratie": 4.5,
+    "campagne": 54.9
+   },
+   "citations": [
+    {
+     "texte": "En tout cas, ce qui est certain, c'est que l'esprit de Noël, chez LFI, c'est un peu particulier.",
+     "url": "https://www.instagram.com/reel/DgfvPrKinKt/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfvPrKinKt/thumbnail.webp"
+    },
+    {
+     "texte": "Brûler la dette, c'est exposer la France à la perte de son crédit, et les Français à la perte de leur épargne et à la perte de leur prospérité.",
+     "url": "https://www.instagram.com/reel/DgkU15EixqV/",
+     "plateforme": "instagram",
+     "date": "2026-12-05",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgkU15EixqV/thumbnail.webp"
+    },
+    {
+     "texte": "Je pense que nous devons rassembler la droite et le centre si nous voulons l'emporter lors de l'élection présidentielle.",
+     "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYO4VNo4t_/thumbnail.webp"
+    },
+    {
+     "texte": "Elle est locataire de l'IA des autres, chez des alliés qui, à cette table, jouent contre elle.",
+     "url": "https://www.instagram.com/reel/Dghkz4liJXL/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dghkz4liJXL/thumbnail.webp"
+    },
+    {
+     "texte": "mon opposition à la primaire, qui à mon avis est un instrument de division bien plus qu'un instrument de rassemblement",
+     "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYO4VNo4t_/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "perte",
+     "n": 3,
+     "score": 4.88,
+     "extraits": [
+      {
+       "texte": "Brûler la dette, c'est exposer la France à la perte de son crédit, et les Français à la perte de leur épargne et à la perte de leur prospérité.",
+       "url": "https://www.instagram.com/reel/DgkU15EixqV/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "puissance",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Alors l'Europe loue leur puissance de calcul.",
+       "url": "https://www.instagram.com/reel/Dghkz4liJXL/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "vote",
+     "n": 2,
+     "score": 2.94,
+     "extraits": [
+      {
+       "texte": "Et ce qui compte, ce n'est pas les sondages quatre mois avant, les fouilles quatre mois avant, c'est les votes, le jour du vote, en l'occurrence lors du premier tour.",
+       "url": "https://www.instagram.com/reel/DgkU15EixqV/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "rassembler",
+     "n": 2,
+     "score": 2.94,
+     "extraits": [
+      {
+       "texte": "Je pense que nous devons rassembler la droite et le centre si nous voulons l'emporter lors de l'élection présidentielle.",
+       "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "mon opposition à la primaire, qui à mon avis est un instrument de division bien plus qu'un instrument de rassemblement",
+       "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "instrument",
+     "n": 2,
+     "score": 2.94,
+     "extraits": [
+      {
+       "texte": "mon opposition à la primaire, qui à mon avis est un instrument de division bien plus qu'un instrument de rassemblement",
+       "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "europe",
+     "n": 2,
+     "score": 2.6,
+     "extraits": [
+      {
+       "texte": "À peine 5% pour l'Europe.",
+       "url": "https://www.instagram.com/reel/Dghkz4liJXL/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "rassemblement",
+     "n": 2,
+     "score": 2.35,
+     "extraits": [
+      {
+       "texte": "mon opposition à la primaire, qui à mon avis est un instrument de division bien plus qu'un instrument de rassemblement",
+       "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Moi, je ne suis pas là pour éliminer qui que ce soit, je suis là pour rassembler parce que je pense que ce rassemblement est indispensable.",
+       "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "droit",
+     "n": 2,
+     "score": 0.79,
+     "extraits": [
+      {
+       "texte": "Je pense que nous devons rassembler la droite et le centre si nous voulons l'emporter lors de l'élection présidentielle.",
+       "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "c'est le refus explicite de toute association, de toute compromission avec l'extrême droite.",
+       "url": "https://www.instagram.com/reel/DgYO4VNo4t_/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "retailleau": {
+   "nb_videos": 19,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 11,
+    "travail": 0,
+    "securite": 47.2,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 5.7,
+    "international": 8.5,
+    "democratie": 0,
+    "campagne": 27.6
+   },
+   "citations": [
+    {
+     "texte": "Et le message que vous portez pour le peuple iranien, pour votre peuple, vous le portez aussi pour la France.",
+     "url": "https://www.instagram.com/reel/DgaefnYtggO/",
+     "plateforme": "instagram",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgaefnYtggO/thumbnail.webp"
+    },
+    {
+     "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+     "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+     "plateforme": "instagram",
+     "date": "2026-12-02",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgdYlZzKJ1J/thumbnail.webp"
+    },
+    {
+     "texte": "En fait, ils agissent avec un comportement totalement fasciste. Le fascisme, d'ailleurs, historiquement, a commencé à gauche.",
+     "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714051276266278177/thumbnail.webp"
+    },
+    {
+     "texte": "2027 c'est l'élection vraiment de la dernière chance. Jamais une élection à la présidence de la République n'aura autant compté.",
+     "url": "https://www.instagram.com/reel/DgaFA06tAi6/",
+     "plateforme": "instagram",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgaFA06tAi6/thumbnail.webp"
+    },
+    {
+     "texte": "Élus président de la République en 2027, j'engagerai le plan Vauban numérique. D'abord, vos données de santé seront hébergées sur des serveurs français, sous la loi française.",
+     "url": "https://www.instagram.com/reel/DgibJD7KoPt/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgibJD7KoPt/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "bouge",
+     "n": 6,
+     "score": 4.11,
+     "extraits": [
+      {
+       "texte": "le réflexe, la manie socialiste, c'est ça bouge, on taxe, ça bouge pas beaucoup, on réglemente, ça bouge plus du tout, on subventionne.",
+       "url": "https://www.instagram.com/reel/DgiBGuLKmQ-/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "le réflexe, la manie socialiste, c'est ça bouge, on taxe, ça bouge pas beaucoup, on réglemente, ça bouge plus du tout, on subventionne.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7715470235649740071",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "données",
+     "n": 6,
+     "score": 4.11,
+     "extraits": [
+      {
+       "texte": "La France est une passoire numérique, le deuxième pays au monde pour les vols de données.",
+       "url": "https://www.instagram.com/reel/DgibJD7KoPt/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "D'abord, vos données de santé seront hébergées sur des serveurs français, sous la loi française.",
+       "url": "https://www.instagram.com/reel/DgibJD7KoPt/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "magistrat",
+     "n": 4,
+     "score": 3.74,
+     "extraits": [
+      {
+       "texte": "je suis accueilli par un magistrat du parquet qui me dit avec un sourire pincé, vous savez, monsieur Rotaillot, je suis du syndicat de la magistrature.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "syndicat",
+     "n": 4,
+     "score": 3.74,
+     "extraits": [
+      {
+       "texte": "je suis accueilli par un magistrat du parquet qui me dit avec un sourire pincé, vous savez, monsieur Rotaillot, je suis du syndicat de la magistrature.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "apologie",
+     "n": 4,
+     "score": 3.74,
+     "extraits": [
+      {
+       "texte": "La justice française a reconnu coupable pour apologie du terrorisme, ce qui n'est pas rien, Rima Hassan.",
+       "url": "https://www.instagram.com/reel/Dgawkvmq213/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Pour apologie du terrorisme.",
+       "url": "https://www.instagram.com/reel/Dgczb14tIUt/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "parents",
+     "n": 4,
+     "score": 3.74,
+     "extraits": [
+      {
+       "texte": "Lorsqu'on a un grand-père, une grand-mère, ses parents, on le cultive ce lien.",
+       "url": "https://www.instagram.com/reel/DgfuKOuqpBX/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Vous remarquerez que ce soit en Union soviétique, au Cambodge, en Chine, la dénonciation des parents par les enfants a toujours été un point commun de ces régimes-là.",
+       "url": "https://www.instagram.com/reel/DgfuKOuqpBX/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "numérique",
+     "n": 4,
+     "score": 3.74,
+     "extraits": [
+      {
+       "texte": "La France est une passoire numérique, le deuxième pays au monde pour les vols de données.",
+       "url": "https://www.instagram.com/reel/DgibJD7KoPt/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "j'engagerai le plan Vauban numérique.",
+       "url": "https://www.instagram.com/reel/DgibJD7KoPt/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "peuple iranien",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Et le message que vous portez pour le peuple iranien, pour votre peuple, vous le portez aussi pour la France.",
+       "url": "https://www.instagram.com/reel/DgaefnYtggO/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Et le message que vous portez pour le peuple iranien, pour votre peuple, vous le portez aussi pour la France.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714380161902300449",
+       "date": "2026-12-01",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "parquet",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "je suis accueilli par un magistrat du parquet qui me dit avec un sourire pincé, vous savez, monsieur Rotaillot, je suis du syndicat de la magistrature.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "je suis accueilli par un magistrat du parquet qui me dit avec un sourire pincé, vous savez, monsieur Rotaillot, je suis du syndicat de la magistrature.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "magistrature",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "je suis accueilli par un magistrat du parquet qui me dit avec un sourire pincé, vous savez, monsieur Rotaillot, je suis du syndicat de la magistrature.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "je suis accueilli par un magistrat du parquet qui me dit avec un sourire pincé, vous savez, monsieur Rotaillot, je suis du syndicat de la magistrature.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "parfaitement",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "reprises",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "dénoncé",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il sait parfaitement qu'à plusieurs reprises, j'ai dénoncé ce syndicat qui ne respecte pas la loi.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "ordonnance",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "devoir",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "réserve",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "neutralité",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "impartialité",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'ordonnance de décembre 1958 qui demande au magistrat un devoir de réserve, une neutralité, une impartialité.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "étonner",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Donc il ne faut pas, si vous voulez, s'étonner que les Français soient méfiants.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc il ne faut pas, si vous voulez, s'étonner que les Français soient méfiants.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "soient méfiants",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Donc il ne faut pas, si vous voulez, s'étonner que les Français soient méfiants.",
+       "url": "https://www.instagram.com/reel/DgdYlZzKJ1J/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc il ne faut pas, si vous voulez, s'étonner que les Français soient méfiants.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714802720682593569",
+       "date": "2026-12-02",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "week-end",
+     "n": 2,
+     "score": 3.15,
+     "extraits": []
+    },
+    {
+     "mot": "biarris",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Ce qui s'est passé ce week-end à Biarris pour un banquet du canon français est absolument inacceptable.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ce qui s'est passé ce week-end à Biarris pour un banquet du canon français est absolument inacceptable.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "canon",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Ce qui s'est passé ce week-end à Biarris pour un banquet du canon français est absolument inacceptable.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ce qui s'est passé ce week-end à Biarris pour un banquet du canon français est absolument inacceptable.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "inacceptable",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Ce qui s'est passé ce week-end à Biarris pour un banquet du canon français est absolument inacceptable.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ce qui s'est passé ce week-end à Biarris pour un banquet du canon français est absolument inacceptable.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "participants",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Des violences contre les participants qui n'avaient rien demandé, des violences aussi contre les policiers, 7 ont été blessés.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Des violences contre les participants qui n'avaient rien demandé, des violences aussi contre les policiers, 7 ont été blessés.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "policiers",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Des violences contre les participants qui n'avaient rien demandé, des violences aussi contre les policiers, 7 ont été blessés.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Des violences contre les participants qui n'avaient rien demandé, des violences aussi contre les policiers, 7 ont été blessés.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "blessés",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "Des violences contre les participants qui n'avaient rien demandé, des violences aussi contre les policiers, 7 ont été blessés.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Des violences contre les participants qui n'avaient rien demandé, des violences aussi contre les policiers, 7 ont été blessés.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "agissent",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "En fait, ils agissent avec un comportement totalement fasciste.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "En fait, ils agissent avec un comportement totalement fasciste.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "comportement",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "En fait, ils agissent avec un comportement totalement fasciste.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "En fait, ils agissent avec un comportement totalement fasciste.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "fasciste",
+     "n": 2,
+     "score": 3.15,
+     "extraits": [
+      {
+       "texte": "En fait, ils agissent avec un comportement totalement fasciste.",
+       "url": "https://www.tiktok.com/@brunoretailleauoff/video/7714051276266278177",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "En fait, ils agissent avec un comportement totalement fasciste.",
+       "url": "https://www.instagram.com/reel/DgYK3n_NFXd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "roussel": {
+   "nb_videos": 8,
+   "themes": {
+    "pouvoir-achat": 5.5,
+    "sante": 0,
+    "travail": 3.8,
+    "securite": 4.5,
+    "immigration": 22.2,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 12.4,
+    "international": 0,
+    "democratie": 3.6,
+    "campagne": 47.8
+   },
+   "citations": [
+    {
+     "texte": "Faites en sorte que moi aussi je puisse bousculer la gauche et lui donner de la force",
+     "url": "https://www.instagram.com/reel/DgX5QhFuF5i/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgX5QhFuF5i/thumbnail.webp"
+    },
+    {
+     "texte": "Moi, quand j'avais leur âge, j'écrivais des slogans pour libérer Nelson Mandela et contre l'apartheid.",
+     "url": "https://www.instagram.com/reel/DgYNTs2RnrY/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYNTs2RnrY/thumbnail.webp",
+     "position": false
+    },
+    {
+     "texte": "Le racisme, l'antisémitisme, la discrimination ne sont pas des opinions. Ce sont des délits et il faut les condamner.",
+     "url": "https://www.instagram.com/reel/DgZzZX0u93H/",
+     "plateforme": "instagram",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgZzZX0u93H/thumbnail.webp"
+    },
+    {
+     "texte": "quand le Rassemblement National propose 140 milliards d'euros en moins dans les dépenses publiques de l'État, c'est plus une politique d'austérité, c'est une purge pour nos services publics.",
+     "url": "https://www.instagram.com/reel/Dgc8hjPokGE/",
+     "plateforme": "instagram",
+     "date": "2026-12-02",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgc8hjPokGE/thumbnail.webp"
+    },
+    {
+     "texte": "Quand les services publics ne fonctionnent pas, quand un bureau de poste ferme, quand il manque des profs dans les classes, ce n'est pas à cause des migrants.",
+     "url": "https://www.instagram.com/reel/DgiN_oho34f/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgiN_oho34f/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "services publics",
+     "n": 4,
+     "score": 4.73,
+     "extraits": [
+      {
+       "texte": "on se bat justement pour défendre partout, les usines, les services publics le travail, les salariés",
+       "url": "https://www.instagram.com/reel/DgXd0L1OZ8K/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "c'est que quand le Rassemblement National propose 140 milliards d'euros en moins dans les dépenses publiques de l'État, c'est plus une politique d'austérité, c'est une purge pour nos services publics.",
+       "url": "https://www.instagram.com/reel/Dgc8hjPokGE/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "gauche",
+     "n": 7,
+     "score": 2.2,
+     "extraits": [
+      {
+       "texte": "Faites en sorte que moi aussi je puisse bousculer la gauche et lui donner de la force, lui donner justement une autre perspective et une perspective de victoire.",
+       "url": "https://www.instagram.com/reel/DgX5QhFuF5i/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Ce qui est bien la démonstration, qu'un candidat unique de la gauche, ça ne permet pas de gagner.",
+       "url": "https://www.instagram.com/reel/DgiGvXtoiHK/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "perspective",
+     "n": 2,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "Faites en sorte que moi aussi je puisse bousculer la gauche et lui donner de la force, lui donner justement une autre perspective et une perspective de victoire.",
+       "url": "https://www.instagram.com/reel/DgX5QhFuF5i/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "racisme",
+     "n": 2,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "Moi, quand j'avais leur âge, je manifestais avec SOS Racisme, et eux faisaient des croix gammées, et dénoncer les juifs.",
+       "url": "https://www.instagram.com/reel/DgYNTs2RnrY/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Le racisme, l'antisémitisme, la discrimination ne sont pas des opinions.",
+       "url": "https://www.instagram.com/reel/DgZzZX0u93H/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "migrants",
+     "n": 2,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "Il ne peut pas y avoir d'assimilation entre les migrants, les immigrés, la violence, les crimes et le terrorisme.",
+       "url": "https://www.instagram.com/reel/DgZzZX0u93H/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Quand les services publics ne fonctionnent pas, quand un bureau de poste ferme, quand il manque des profs dans les classes, ce n'est pas à cause des migrants.",
+       "url": "https://www.instagram.com/reel/DgiN_oho34f/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "défendre",
+     "n": 2,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "on se bat justement pour défendre partout, les usines, les services publics le travail, les salariés",
+       "url": "https://www.instagram.com/reel/DgXd0L1OZ8K/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Alors oui, les services publics, il faut les défendre, mais pas en supprimant les moyens de l'État, en lui en donnant plus.",
+       "url": "https://www.instagram.com/reel/Dgc8hjPokGE/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "revenez",
+     "n": 2,
+     "score": 4.15,
+     "extraits": [
+      {
+       "texte": "Revenez, revenez vers cette gauche sincère, authentique, que je souhaite représenter dans cette élection.",
+       "url": "https://www.instagram.com/reel/DgXd0L1OZ8K/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "rassembler",
+     "n": 2,
+     "score": 2.54,
+     "extraits": [
+      {
+       "texte": "Parce que moi, je me sens en capacité de rassembler, de rassembler les Français.",
+       "url": "https://www.instagram.com/reel/DgX5QhFuF5i/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "c'est que quand le Rassemblement National propose 140 milliards d'euros en moins dans les dépenses publiques de l'État, c'est plus une politique d'austérité, c'est une purge pour nos services publics.",
+       "url": "https://www.instagram.com/reel/Dgc8hjPokGE/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "rassemblement national",
+     "n": 2,
+     "score": 2.54,
+     "extraits": [
+      {
+       "texte": "c'est que quand le Rassemblement National propose 140 milliards d'euros en moins dans les dépenses publiques de l'État, c'est plus une politique d'austérité, c'est une purge pour nos services publics.",
+       "url": "https://www.instagram.com/reel/Dgc8hjPokGE/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Et j'accuse le Rassemblement National de faire de l'étranger, de l'immigré, le bouc émissaire de tous les maux de la France alors que ce n'est pas vrai.",
+       "url": "https://www.instagram.com/reel/DgiN_oho34f/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "immigrés",
+     "n": 2,
+     "score": 2.2,
+     "extraits": [
+      {
+       "texte": "Il ne peut pas y avoir d'assimilation entre les migrants, les immigrés, la violence, les crimes et le terrorisme.",
+       "url": "https://www.instagram.com/reel/DgZzZX0u93H/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Et j'accuse le Rassemblement National de faire de l'étranger, de l'immigré, le bouc émissaire de tous les maux de la France alors que ce n'est pas vrai.",
+       "url": "https://www.instagram.com/reel/DgiN_oho34f/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "voter",
+     "n": 2,
+     "score": 2.2,
+     "extraits": [
+      {
+       "texte": "Et c'est pour ça que ma candidature a la vocation à aller convaincre beaucoup d'hommes et de femmes à voter de nouveau pour un candidat de gauche",
+       "url": "https://www.instagram.com/reel/DgiGvXtoiHK/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Tendre la main à celles et ceux qui, aujourd'hui, sont dégoûtés de la politique, ont été déçus par la gauche et pensent même voter à l'extrême droite.",
+       "url": "https://www.instagram.com/reel/DgXd0L1OZ8K/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "état",
+     "n": 2,
+     "score": 1.31,
+     "extraits": [
+      {
+       "texte": "c'est que quand le Rassemblement National propose 140 milliards d'euros en moins dans les dépenses publiques de l'État, c'est plus une politique d'austérité, c'est une purge pour nos services publics.",
+       "url": "https://www.instagram.com/reel/Dgc8hjPokGE/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Alors oui, les services publics, il faut les défendre, mais pas en supprimant les moyens de l'État, en lui en donnant plus.",
+       "url": "https://www.instagram.com/reel/Dgc8hjPokGE/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "tondelier": {
+   "nb_videos": 1,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 11,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 0,
+    "democratie": 0,
+    "campagne": 89
+   },
+   "citations": [
+    {
+     "texte": "nous sommes tombés d'accord sur une coalition gouvernementale, une coalition programmatique, une coalition législative pour l'élection présidentielle.",
+     "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYjNThz3gU/thumbnail.webp"
+    },
+    {
+     "texte": "Le sujet, c'est que pour la première fois, depuis 15 ans, on va avoir un candidat de gauche au deuxième tour de l'élection présidentielle.",
+     "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYjNThz3gU/thumbnail.webp"
+    },
+    {
+     "texte": "Moi, j'ai commencé cette campagne en disant je suis pour l'écologie et pour l'Union.",
+     "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYjNThz3gU/thumbnail.webp"
+    },
+    {
+     "texte": "Que toute la gauche soit rassemblée derrière Jean-Luc Mélenchon.",
+     "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYjNThz3gU/thumbnail.webp"
+    },
+    {
+     "texte": "Tous ces marqueurs que j'avais mis sur la table ont été intégrés dans l'accord de coalition.",
+     "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYjNThz3gU/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "coalition",
+     "n": 4,
+     "score": 5.77,
+     "extraits": [
+      {
+       "texte": "nous sommes tombés d'accord sur une coalition gouvernementale, une coalition programmatique, une coalition législative pour l'élection présidentielle.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Tous ces marqueurs que j'avais mis sur la table ont été intégrés dans l'accord de coalition.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "accord",
+     "n": 3,
+     "score": 5.52,
+     "extraits": [
+      {
+       "texte": "nous sommes tombés d'accord sur une coalition gouvernementale, une coalition programmatique, une coalition législative pour l'élection présidentielle.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Tous ces marqueurs que j'avais mis sur la table ont été intégrés dans l'accord de coalition.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "climatique",
+     "n": 2,
+     "score": 5.18,
+     "extraits": [
+      {
+       "texte": "la solitude, le pays à hauteur d'enfants, le congé climatique.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "écologie",
+     "n": 2,
+     "score": 5.18,
+     "extraits": [
+      {
+       "texte": "C'est un accord qui sera soumis aux adhérents des écologistes qui auront à se prononcer d'ici le 13 décembre.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Moi, j'ai commencé cette campagne en disant je suis pour l'écologie et pour l'Union.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "union",
+     "n": 2,
+     "score": 2.98,
+     "extraits": [
+      {
+       "texte": "Moi, j'ai commencé cette campagne en disant je suis pour l'écologie et pour l'Union.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "gauche",
+     "n": 2,
+     "score": 1.75,
+     "extraits": [
+      {
+       "texte": "Le sujet, c'est que pour la première fois, depuis 15 ans, on va avoir un candidat de gauche au deuxième tour de l'élection présidentielle.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Que toute la gauche soit rassemblée derrière Jean-Luc Mélenchon.",
+       "url": "https://www.instagram.com/reel/DgYjNThz3gU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "zemmour": {
+   "nb_videos": 10,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 13.7,
+    "immigration": 30.1,
+    "ecologie": 0,
+    "education": 7.9,
+    "logement": 1.9,
+    "finances": 10.1,
+    "international": 0,
+    "democratie": 13.3,
+    "campagne": 23
+   },
+   "citations": [
+    {
+     "texte": "Si vous voulez l'immigration négative par le moyen de la remigration, il faut voter Éric Zemmour.",
+     "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgXj85RuLbd/thumbnail.webp"
+    },
+    {
+     "texte": "Nous avons affaire à des sectes totalitaires qui veulent pourrir les règles démocratiques et l'expression publique de ses adversaires.",
+     "url": "https://www.instagram.com/reel/Dgk7_MsKUnB/",
+     "plateforme": "instagram",
+     "date": "2026-12-05",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgk7_MsKUnB/thumbnail.webp"
+    },
+    {
+     "texte": "C'est-à-dire que, je vous donne un exemple, moi sur 5 ans je veux renvoyer 2 millions de personnes.",
+     "url": "https://www.instagram.com/reel/DgcbzsNOcaD/",
+     "plateforme": "instagram",
+     "date": "2026-12-02",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgcbzsNOcaD/thumbnail.webp"
+    },
+    {
+     "texte": "Je propose la création de 100 000 places de prison. Pour mettre tous ces gens en prison justement.",
+     "url": "https://www.instagram.com/reel/DgZWourO-NR/",
+     "plateforme": "instagram",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgZWourO-NR/thumbnail.webp"
+    },
+    {
+     "texte": "Donc le peuple n'a plus le pouvoir, car c'est le juge qui détermine.",
+     "url": "https://www.instagram.com/reel/DgfPWjJKp8J/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfPWjJKp8J/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "immigration",
+     "n": 7,
+     "score": 4.55,
+     "extraits": [
+      {
+       "texte": "La première leçon, c'est sur le fond, c'est-à-dire que ces élections ont tourné autour d'un thème principal, l'immigration.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'immigration est en train de redéfinir dans toute l'Europe.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "accueillir",
+     "n": 4,
+     "score": 4.04,
+     "extraits": [
+      {
+       "texte": "Lui, il dit, je veux accueillir moins pour accueillir mieux.",
+       "url": "https://www.instagram.com/reel/DgYLQnvuH9a/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Moi, je ne veux plus accueillir.",
+       "url": "https://www.instagram.com/reel/DgYLQnvuH9a/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "immigration négative",
+     "n": 3,
+     "score": 3.79,
+     "extraits": [
+      {
+       "texte": "La première leçon, c'est sur le fond, c'est-à-dire que ces élections ont tourné autour d'un thème principal, l'immigration.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'immigration est en train de redéfinir dans toute l'Europe.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "renvoyer",
+     "n": 3,
+     "score": 3.79,
+     "extraits": [
+      {
+       "texte": "Je veux renvoyer.",
+       "url": "https://www.instagram.com/reel/DgYLQnvuH9a/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il faut renvoyer.",
+       "url": "https://www.instagram.com/reel/DgcbzsNOcaD/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "remigration",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Nous, nous sommes les seuls à dire qu'il faut une remigration.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Si vous voulez l'immigration négative par le moyen de la remigration, il faut voter Éric Zemmour.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "voter éric",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Si vous voulez l'immigration négative par le moyen de la remigration, il faut voter Éric Zemmour.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Si vous voulez l'union des droites, il faut voter Éric Zemmour pour que notre avenir soit français.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "éric zemmour",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Si vous voulez l'immigration négative par le moyen de la remigration, il faut voter Éric Zemmour.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Si vous voulez l'union des droites, il faut voter Éric Zemmour pour que notre avenir soit français.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "pourrir",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "l'extrême-gauche a décidé de pourrir cette campagne présidentielle, d'empêcher ses adversaires de s'exprimer, de venir à la rencontre des Français.",
+       "url": "https://www.instagram.com/reel/Dgk7_MsKUnB/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Nous avons affaire à des sectes totalitaires qui veulent pourrir les règles démocratiques et l'expression publique de ses adversaires.",
+       "url": "https://www.instagram.com/reel/Dgk7_MsKUnB/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "adversaires",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "l'extrême-gauche a décidé de pourrir cette campagne présidentielle, d'empêcher ses adversaires de s'exprimer, de venir à la rencontre des Français.",
+       "url": "https://www.instagram.com/reel/Dgk7_MsKUnB/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Nous avons affaire à des sectes totalitaires qui veulent pourrir les règles démocratiques et l'expression publique de ses adversaires.",
+       "url": "https://www.instagram.com/reel/Dgk7_MsKUnB/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "déficit",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "il annonce 200 milliards de baisse de dépense, mais il ne consacre que 40 milliards à la réduction du déficit, ce qui fait 4% de déficit par rapport au PIB, ce qui […]",
+       "url": "https://www.instagram.com/reel/DgYLQnvuH9a/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "prison",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Je propose la création de 100 000 places de prison.",
+       "url": "https://www.instagram.com/reel/DgZWourO-NR/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "embauche",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Sur ces 2,3 millions, je n'embauche que 1,5 millions.",
+       "url": "https://www.instagram.com/reel/DgXE_uSur7r/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "écrire",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "la moitié des enfants qui rentrent en sixième ne savent pas lire et écrire correctement",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc il faut revenir aux méthodes traditionnelles, vous les connaissez tous, par cœur, méthode syllabique pour apprendre à lire et à écrire, récitation, dictée",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "méthodes traditionnelles",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Retour des méthodes traditionnelles.",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc il faut revenir aux méthodes traditionnelles, vous les connaissez tous, par cœur, méthode syllabique pour apprendre à lire et à écrire, récitation, dictée",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "antifas",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Les liens entre la gauche politique et les antifas étaient clairs.",
+       "url": "https://www.instagram.com/reel/Dgiivq8KeY-/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je vous le dis et je vous le redis, les antifas sont en vérité les milices de LFI.",
+       "url": "https://www.instagram.com/reel/Dgiivq8KeY-/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "constitutionnel",
+     "n": 2,
+     "score": 3.45,
+     "extraits": [
+      {
+       "texte": "Il est enfermé par le Conseil constitutionnel.",
+       "url": "https://www.instagram.com/reel/DgfPWjJKp8J/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "méthodes",
+     "n": 3,
+     "score": 2.69,
+     "extraits": [
+      {
+       "texte": "Retour des méthodes traditionnelles.",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc il faut revenir aux méthodes traditionnelles, vous les connaissez tous, par cœur, méthode syllabique pour apprendre à lire et à écrire, récitation, dictée",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "juge",
+     "n": 3,
+     "score": 2.69,
+     "extraits": [
+      {
+       "texte": "C'est-à-dire que le juge constitutionnel depuis 50 ans s'est auto-octroyé le pouvoir d'apprécier une loi en fonction du fond",
+       "url": "https://www.instagram.com/reel/DgfPWjJKp8J/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc le peuple n'a plus le pouvoir, car c'est le juge qui détermine.",
+       "url": "https://www.instagram.com/reel/DgfPWjJKp8J/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "est-à-dire",
+     "n": 3,
+     "score": 2.18,
+     "extraits": []
+    },
+    {
+     "mot": "train",
+     "n": 2,
+     "score": 2.35,
+     "extraits": [
+      {
+       "texte": "L'immigration est en train de redéfinir dans toute l'Europe.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "amis",
+     "n": 2,
+     "score": 2.35,
+     "extraits": [
+      {
+       "texte": "Donc, je vous le dis, mes amis, le seul qui fera demain, dans le cadre d'une élection législative, une union des droites avec le RN et LR, c'est Reconquête et c'est moi.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc, je dis à nos amis de gauche, faites attention, parce que quand on veut interdire des banquets aux Français, en général, ça finit mal.",
+       "url": "https://www.instagram.com/reel/DgaRebEO05v/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "territoire",
+     "n": 3,
+     "score": 1.84,
+     "extraits": [
+      {
+       "texte": "C'est une prise de territoire, une conquête de territoire.",
+       "url": "https://www.instagram.com/reel/DgZWourO-NR/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "abord",
+     "n": 2,
+     "score": 1.84,
+     "extraits": [
+      {
+       "texte": "D'abord, on arrête évidemment quasiment toute immigration.",
+       "url": "https://www.instagram.com/reel/DgcbzsNOcaD/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'intellectuel suédois qui fait l'éloge de la violence, d'abord matérielle, mais qui doit conduire ensuite, il ne le cache même pas, à la violence physique et au terrorisme",
+       "url": "https://www.instagram.com/reel/Dgiivq8KeY-/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "référendum",
+     "n": 2,
+     "score": 1.84,
+     "extraits": [
+      {
+       "texte": "Mais entre-temps, on aura changé la loi par référendum.",
+       "url": "https://www.instagram.com/reel/DgcbzsNOcaD/",
+       "date": "2026-12-02",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "si le gouvernement estime que ce texte de loi est très important, il aura l'autorisation de le présenter soit à référendum, que le peuple tranche",
+       "url": "https://www.instagram.com/reel/DgfPWjJKp8J/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "banquet",
+     "n": 2,
+     "score": 1.84,
+     "extraits": [
+      {
+       "texte": "Vous entendez donc la gauche condamnée, perrorée, insultée, tous ces banquets français.",
+       "url": "https://www.instagram.com/reel/DgaRebEO05v/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc, je dis à nos amis de gauche, faites attention, parce que quand on veut interdire des banquets aux Français, en général, ça finit mal.",
+       "url": "https://www.instagram.com/reel/DgaRebEO05v/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "lire",
+     "n": 2,
+     "score": 1.84,
+     "extraits": [
+      {
+       "texte": "la moitié des enfants qui rentrent en sixième ne savent pas lire et écrire correctement",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc il faut revenir aux méthodes traditionnelles, vous les connaissez tous, par cœur, méthode syllabique pour apprendre à lire et à écrire, récitation, dictée",
+       "url": "https://www.instagram.com/reel/DgeyPWXqO2_/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "propose",
+     "n": 3,
+     "score": 1.39,
+     "extraits": [
+      {
+       "texte": "Je propose des amendes de 5000 euros pour tous ceux qui sont pris en flagrant délit.",
+       "url": "https://www.instagram.com/reel/DgZWourO-NR/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Moi je propose d'attraper tout le monde.",
+       "url": "https://www.instagram.com/reel/DgZWourO-NR/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "prise",
+     "n": 2,
+     "score": 1.51,
+     "extraits": [
+      {
+       "texte": "C'est une prise de territoire, une conquête de territoire.",
+       "url": "https://www.instagram.com/reel/DgZWourO-NR/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je propose des amendes de 5000 euros pour tous ceux qui sont pris en flagrant délit.",
+       "url": "https://www.instagram.com/reel/DgZWourO-NR/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "augmenté",
+     "n": 2,
+     "score": 1.51,
+     "extraits": [
+      {
+       "texte": "Alors que la population a augmenté de 15%, on a augmenté les effectifs publics de 28 à 30%.",
+       "url": "https://www.instagram.com/reel/DgXE_uSur7r/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "seule",
+     "n": 2,
+     "score": 1.26,
+     "extraits": [
+      {
+       "texte": "Nous, nous sommes les seuls à dire qu'il faut une remigration.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Donc, je vous le dis, mes amis, le seul qui fera demain, dans le cadre d'une élection législative, une union des droites avec le RN et LR, c'est Reconquête et c'est moi.",
+       "url": "https://www.instagram.com/reel/DgXj85RuLbd/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "riner": {
+   "nb_videos": 6,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 20.1,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 12.9,
+    "logement": 0,
+    "finances": 0,
+    "international": 46.8,
+    "democratie": 15.1,
+    "campagne": 5
+   },
+   "citations": [
+    {
+     "texte": "Moi, la France dont je parle, le soleil ne se couche jamais. Moi, dans mon programme, je n'oublie personne.",
+     "url": "https://www.tiktok.com/@teddyriner/video/7714027877066476833",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714027877066476833/thumbnail.webp"
+    },
+    {
+     "texte": "Un pays qui ne pense pas à son avenir, c'est un pays qui n'investit pas sur sa jeunesse.",
+     "url": "https://www.tiktok.com/@teddyriner/video/7714005256308296999",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714005256308296999/thumbnail.webp"
+    },
+    {
+     "texte": "Je dis juste un moment, on a besoin de transparence financière sur où va notre argent.",
+     "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgYPc-8IXYB/thumbnail.webp"
+    },
+    {
+     "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine. Parce que le Parlement n'a pas été mis au courant.",
+     "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714072072007306529/thumbnail.webp"
+    },
+    {
+     "texte": "Je n'ai jamais commencé un combat pour ne pas le finir.",
+     "url": "https://www.instagram.com/reel/DgX13a4oKCb/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgX13a4oKCb/thumbnail.webp",
+     "position": false
+    }
+   ],
+   "mots": [
+    {
+     "mot": "outre-mer",
+     "n": 4,
+     "score": 5.56,
+     "extraits": []
+    },
+    {
+     "mot": "troupes",
+     "n": 4,
+     "score": 5.56,
+     "extraits": [
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "ukraine",
+     "n": 6,
+     "score": 3.98,
+     "extraits": [
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Devons-nous continuer à soutenir l'Ukraine financièrement et militairement parlant ?",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "métropolitaine",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Souvent, on dit la France métropolitaine et les Outre-mer.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714027877066476833",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Souvent, on dit la France métropolitaine et les Outre-mer.",
+       "url": "https://www.instagram.com/reel/DgX-iJ6oVXU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "soleil",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Moi, la France dont je parle, le soleil ne se couche jamais.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714027877066476833",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Moi, la France dont je parle, le soleil ne se couche jamais.",
+       "url": "https://www.instagram.com/reel/DgX-iJ6oVXU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "guadeloupe",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Quand j'entends en Guadeloupe des personnes qui n'ont pas d'eau pendant deux mois et que j'entends en Outre-mer qu'il y a des problématiques comme celle-ci, des problèmes d'insécurité",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714027877066476833",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Quand j'entends en Guadeloupe des personnes qui n'ont pas d'eau pendant deux mois et que j'entends en Outre-mer qu'il y a des problématiques comme celle-ci, des problèmes d'insécurité",
+       "url": "https://www.instagram.com/reel/DgX-iJ6oVXU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "insécurité",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Quand j'entends en Guadeloupe des personnes qui n'ont pas d'eau pendant deux mois et que j'entends en Outre-mer qu'il y a des problématiques comme celle-ci, des problèmes d'insécurité",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714027877066476833",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Quand j'entends en Guadeloupe des personnes qui n'ont pas d'eau pendant deux mois et que j'entends en Outre-mer qu'il y a des problématiques comme celle-ci, des problèmes d'insécurité",
+       "url": "https://www.instagram.com/reel/DgX-iJ6oVXU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "investit",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Un pays qui ne pense pas à son avenir, c'est un pays qui n'investit pas sur sa jeunesse.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714005256308296999",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Un pays qui ne pense pas à son avenir, c'est un pays qui n'investit pas sur sa jeunesse.",
+       "url": "https://www.instagram.com/reel/DgX13a4oKCb/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "transparence financière",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Je dis juste un moment, on a besoin de transparence financière sur où va notre argent.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je dis juste un moment, on a besoin de transparence financière sur où va notre argent.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "argent",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Je dis juste un moment, on a besoin de transparence financière sur où va notre argent.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je dis juste un moment, on a besoin de transparence financière sur où va notre argent.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "parlement",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Parce que le Parlement n'a pas été mis au courant.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Parce que le Parlement n'a pas été mis au courant.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "conflit",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Si le conflit s'intensifie, que vont devenir les troupes qui sont en Ukraine ?",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Si le conflit s'intensifie, que vont devenir les troupes qui sont en Ukraine ?",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "intensifie",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Si le conflit s'intensifie, que vont devenir les troupes qui sont en Ukraine ?",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Si le conflit s'intensifie, que vont devenir les troupes qui sont en Ukraine ?",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "devons-nous continuer",
+     "n": 2,
+     "score": 4.97,
+     "extraits": []
+    },
+    {
+     "mot": "soutenir",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Devons-nous continuer à soutenir l'Ukraine financièrement et militairement parlant ?",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Devons-nous continuer à soutenir l'Ukraine financièrement et militairement parlant ?",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "ukraine financièrement",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Devons-nous continuer à soutenir l'Ukraine financièrement et militairement parlant ?",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "militairement parlant",
+     "n": 2,
+     "score": 4.97,
+     "extraits": [
+      {
+       "texte": "Devons-nous continuer à soutenir l'Ukraine financièrement et militairement parlant ?",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Devons-nous continuer à soutenir l'Ukraine financièrement et militairement parlant ?",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "couche",
+     "n": 2,
+     "score": 3.87,
+     "extraits": [
+      {
+       "texte": "Moi, la France dont je parle, le soleil ne se couche jamais.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714027877066476833",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Moi, la France dont je parle, le soleil ne se couche jamais.",
+       "url": "https://www.instagram.com/reel/DgX-iJ6oVXU/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "explique",
+     "n": 2,
+     "score": 3.87,
+     "extraits": [
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "est-ce",
+     "n": 2,
+     "score": 3.36,
+     "extraits": []
+    },
+    {
+     "mot": "devenir",
+     "n": 2,
+     "score": 3.36,
+     "extraits": [
+      {
+       "texte": "Si le conflit s'intensifie, que vont devenir les troupes qui sont en Ukraine ?",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Si le conflit s'intensifie, que vont devenir les troupes qui sont en Ukraine ?",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "avenir",
+     "n": 2,
+     "score": 3.02,
+     "extraits": [
+      {
+       "texte": "Un pays qui ne pense pas à son avenir, c'est un pays qui n'investit pas sur sa jeunesse.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714005256308296999",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Un pays qui ne pense pas à son avenir, c'est un pays qui n'investit pas sur sa jeunesse.",
+       "url": "https://www.instagram.com/reel/DgX13a4oKCb/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "jeunesse",
+     "n": 2,
+     "score": 3.02,
+     "extraits": [
+      {
+       "texte": "Un pays qui ne pense pas à son avenir, c'est un pays qui n'investit pas sur sa jeunesse.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714005256308296999",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Un pays qui ne pense pas à son avenir, c'est un pays qui n'investit pas sur sa jeunesse.",
+       "url": "https://www.instagram.com/reel/DgX13a4oKCb/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "état",
+     "n": 2,
+     "score": 2.14,
+     "extraits": [
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.instagram.com/reel/DgYPc-8IXYB/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "J'aimerais que le chef de l'État nous explique qu'est-ce que font ces troupes en Ukraine.",
+       "url": "https://www.tiktok.com/@teddyriner/video/7714072072007306529",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    }
+   ]
+  },
+  "polony": {
+   "nb_videos": 12,
+   "themes": {
+    "pouvoir-achat": 6.1,
+    "sante": 33.5,
+    "travail": 17.7,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 6.6,
+    "international": 8,
+    "democratie": 11.9,
+    "campagne": 16.3
+   },
+   "citations": [
+    {
+     "texte": "Le nombre de lits d'aval se calcule à partir des besoins des urgences, pas à partir d'un objectif d'économie.",
+     "url": "https://www.instagram.com/reel/Dge0zmgwlKC/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dge0zmgwlKC/thumbnail.webp"
+    },
+    {
+     "texte": "Ça fait 20 ans qu'on a des élites qui ne défendent pas, notamment à Bruxelles, les intérêts français.",
+     "url": "https://www.instagram.com/reel/DgW0kCRJYm6/",
+     "plateforme": "instagram",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgW0kCRJYm6/thumbnail.webp"
+    },
+    {
+     "texte": "Les maires ont besoin d'autonomie fiscale parce qu'ils ont besoin d'être responsables.",
+     "url": "https://www.instagram.com/reel/DgZZS8DzUvG/",
+     "plateforme": "instagram",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgZZS8DzUvG/thumbnail.webp"
+    },
+    {
+     "texte": "Je propose de fixer le nombre de médecins à former à partir des besoins de santé de chaque territoire sur 20 ans.",
+     "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+     "plateforme": "instagram",
+     "date": "2026-12-05",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgjs_7OBbbE/thumbnail.webp"
+    },
+    {
+     "texte": "Je suis avant tout pour la production sur le sol français, qui est la seule manière de restaurer notre économie",
+     "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgiMjBGxK17/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "urgence",
+     "n": 5,
+     "score": 2.69,
+     "extraits": [
+      {
+       "texte": "Pour un service d'urgence, c'est une respiration.",
+       "url": "https://www.instagram.com/reel/Dge0zmgwlKC/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Trouver un lit ne devrait pas devenir une seconde urgence dans l'urgence.",
+       "url": "https://www.instagram.com/reel/Dge0zmgwlKC/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "médecins",
+     "n": 5,
+     "score": 2.35,
+     "extraits": [
+      {
+       "texte": "Des gouvernements successifs ont cru que moins de médecins feraient moins de dépenses.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Il faut près de 10 ans pour former un médecin généraliste.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "maires",
+     "n": 2,
+     "score": 3.51,
+     "extraits": [
+      {
+       "texte": "En empêchant les maires d'être responsables devant leurs électeurs.",
+       "url": "https://www.instagram.com/reel/DgZZS8DzUvG/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Les maires ont besoin d'autonomie fiscale parce qu'ils ont besoin d'être responsables.",
+       "url": "https://www.instagram.com/reel/DgZZS8DzUvG/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "autonomie fiscale",
+     "n": 2,
+     "score": 3.51,
+     "extraits": [
+      {
+       "texte": "Les maires ont besoin d'autonomie fiscale parce qu'ils ont besoin d'être responsables.",
+       "url": "https://www.instagram.com/reel/DgZZS8DzUvG/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'idée c'est de vous rendre l'autonomie fiscale pour que vous puissiez enfin décider tout simplement pour vous-même, pour votre territoire.",
+       "url": "https://www.instagram.com/reel/DghIG2wPYcM/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "former",
+     "n": 2,
+     "score": 3.51,
+     "extraits": [
+      {
+       "texte": "Il faut près de 10 ans pour former un médecin généraliste.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je propose de fixer le nombre de médecins à former à partir des besoins de santé de chaque territoire sur 20 ans.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "production",
+     "n": 2,
+     "score": 3.51,
+     "extraits": [
+      {
+       "texte": "Je suis avant tout pour la production sur le sol français, qui est la seule manière de restaurer notre économie et de retrouver de la marge de manœuvre pour payer toutes les […]",
+       "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Moi, ce que je propose, c'est une politique pour la production et les salaires, c'est-à-dire revivifier tous ces territoires, faire en sorte que les gens puissent vivre dignement de leur travail.",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "marge",
+     "n": 2,
+     "score": 3.51,
+     "extraits": [
+      {
+       "texte": "Je suis avant tout pour la production sur le sol français, qui est la seule manière de restaurer notre économie et de retrouver de la marge de manœuvre pour payer toutes les […]",
+       "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "les entreprises retrouvent un peu de marge de manœuvre et peuvent donc elles aussi faire un effort et augmenter les salaires.",
+       "url": "https://www.instagram.com/reel/DgX5QsRBj4L/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "manœuvre",
+     "n": 2,
+     "score": 3.51,
+     "extraits": []
+    },
+    {
+     "mot": "commande",
+     "n": 2,
+     "score": 3.51,
+     "extraits": [
+      {
+       "texte": "C'est derrière utiliser la commande publique pour remplir les carnets de commandes de nos entreprises.",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "service",
+     "n": 2,
+     "score": 2.41,
+     "extraits": [
+      {
+       "texte": "Pour un service d'urgence, c'est une respiration.",
+       "url": "https://www.instagram.com/reel/Dge0zmgwlKC/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "le département de la Nièvre l'an dernier s'est retrouvé 33 jours de suite sans aucun service d'urgence dans tout le département",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "économie",
+     "n": 2,
+     "score": 2.41,
+     "extraits": [
+      {
+       "texte": "Le nombre de lits d'aval se calcule à partir des besoins des urgences, pas à partir d'un objectif d'économie.",
+       "url": "https://www.instagram.com/reel/Dge0zmgwlKC/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je suis avant tout pour la production sur le sol français, qui est la seule manière de restaurer notre économie et de retrouver de la marge de manœuvre pour payer toutes les […]",
+       "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "responsables",
+     "n": 2,
+     "score": 2.41,
+     "extraits": [
+      {
+       "texte": "En empêchant les maires d'être responsables devant leurs électeurs.",
+       "url": "https://www.instagram.com/reel/DgZZS8DzUvG/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Les maires ont besoin d'autonomie fiscale parce qu'ils ont besoin d'être responsables.",
+       "url": "https://www.instagram.com/reel/DgZZS8DzUvG/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "département",
+     "n": 2,
+     "score": 2.41,
+     "extraits": [
+      {
+       "texte": "le département de la Nièvre l'an dernier s'est retrouvé 33 jours de suite sans aucun service d'urgence dans tout le département",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "entreprises",
+     "n": 2,
+     "score": 2.41,
+     "extraits": [
+      {
+       "texte": "C'est derrière utiliser la commande publique pour remplir les carnets de commandes de nos entreprises.",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "les entreprises retrouvent un peu de marge de manœuvre et peuvent donc elles aussi faire un effort et augmenter les salaires.",
+       "url": "https://www.instagram.com/reel/DgX5QsRBj4L/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "rendre",
+     "n": 2,
+     "score": 2.41,
+     "extraits": [
+      {
+       "texte": "Alors on va leur rendre une part de leurs moyens.",
+       "url": "https://www.instagram.com/reel/DghIG2wPYcM/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "territoire",
+     "n": 3,
+     "score": 1.9,
+     "extraits": [
+      {
+       "texte": "Je propose de fixer le nombre de médecins à former à partir des besoins de santé de chaque territoire sur 20 ans.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Moi, ce que je propose, c'est une politique pour la production et les salaires, c'est-à-dire revivifier tous ces territoires, faire en sorte que les gens puissent vivre dignement de leur travail.",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "centres",
+     "n": 3,
+     "score": 1.9,
+     "extraits": [
+      {
+       "texte": "C'est que ça flanche dans l'espace central parce que visiblement les Français réclament une rupture.",
+       "url": "https://www.instagram.com/reel/DgfnnSOhPuW/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je défends des centres de santé publics avec des médecins salariés, exercés en équipe sans porter seul un cabinet.",
+       "url": "https://www.instagram.com/reel/DgmRcbvzCoA/",
+       "date": "2026-12-06",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "intérêts",
+     "n": 2,
+     "score": 1.9,
+     "extraits": [
+      {
+       "texte": "Ça fait 20 ans qu'on a des élites qui ne défendent pas, notamment à Bruxelles, les intérêts français.",
+       "url": "https://www.instagram.com/reel/DgW0kCRJYm6/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Mais enfin, les Français voient très bien que les Allemands défendent leurs intérêts, qu'ils orientent les politiques européennes dans ce sens-là.",
+       "url": "https://www.instagram.com/reel/DgW0kCRJYm6/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "payer",
+     "n": 2,
+     "score": 1.9,
+     "extraits": [
+      {
+       "texte": "Je suis avant tout pour la production sur le sol français, qui est la seule manière de restaurer notre économie et de retrouver de la marge de manœuvre pour payer toutes les […]",
+       "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "il faudra qu'ils travaillent jusqu'à 70 ans parce qu'il n'y aura plus de quoi payer les retraites.",
+       "url": "https://www.instagram.com/reel/DgX5QsRBj4L/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "santé",
+     "n": 3,
+     "score": 1.45,
+     "extraits": [
+      {
+       "texte": "En faisant quoi ?",
+       "url": "https://www.instagram.com/reel/DgZZS8DzUvG/",
+       "date": "2026-12-01",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je propose de fixer le nombre de médecins à former à partir des besoins de santé de chaque territoire sur 20 ans.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "est-à-dire",
+     "n": 2,
+     "score": 1.56,
+     "extraits": []
+    },
+    {
+     "mot": "sociale",
+     "n": 2,
+     "score": 1.56,
+     "extraits": [
+      {
+       "texte": "Je pourrais vous répondre en vous disant que je suis pour la justice sociale et la méritocratie.",
+       "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "comme nous ne produisons plus, nous ne gagnons pas assez pour entretenir notre modèle social",
+       "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "moyens",
+     "n": 2,
+     "score": 1.31,
+     "extraits": [
+      {
+       "texte": "Et de donner aux facultés les moyens correspondants.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Alors on va leur rendre une part de leurs moyens.",
+       "url": "https://www.instagram.com/reel/DghIG2wPYcM/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "seule",
+     "n": 2,
+     "score": 1.31,
+     "extraits": [
+      {
+       "texte": "Je suis avant tout pour la production sur le sol français, qui est la seule manière de restaurer notre économie et de retrouver de la marge de manœuvre pour payer toutes les […]",
+       "url": "https://www.instagram.com/reel/DgiMjBGxK17/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je défends des centres de santé publics avec des médecins salariés, exercés en équipe sans porter seul un cabinet.",
+       "url": "https://www.instagram.com/reel/DgmRcbvzCoA/",
+       "date": "2026-12-06",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "publics",
+     "n": 2,
+     "score": 1.31,
+     "extraits": [
+      {
+       "texte": "C'est derrière utiliser la commande publique pour remplir les carnets de commandes de nos entreprises.",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Je défends des centres de santé publics avec des médecins salariés, exercés en équipe sans porter seul un cabinet.",
+       "url": "https://www.instagram.com/reel/DgmRcbvzCoA/",
+       "date": "2026-12-06",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "propose",
+     "n": 2,
+     "score": 0.94,
+     "extraits": [
+      {
+       "texte": "Je propose de fixer le nombre de médecins à former à partir des besoins de santé de chaque territoire sur 20 ans.",
+       "url": "https://www.instagram.com/reel/Dgjs_7OBbbE/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Moi, ce que je propose, c'est une politique pour la production et les salaires, c'est-à-dire revivifier tous ces territoires, faire en sorte que les gens puissent vivre dignement de leur travail.",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "salaire",
+     "n": 2,
+     "score": 0.67,
+     "extraits": [
+      {
+       "texte": "Moi, ce que je propose, c'est une politique pour la production et les salaires, c'est-à-dire revivifier tous ces territoires, faire en sorte que les gens puissent vivre dignement de leur travail.",
+       "url": "https://www.instagram.com/reel/DgkxV8XpRgQ/",
+       "date": "2026-12-05",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "les entreprises retrouvent un peu de marge de manœuvre et peuvent donc elles aussi faire un effort et augmenter les salaires.",
+       "url": "https://www.instagram.com/reel/DgX5QsRBj4L/",
+       "date": "2026-11-30",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "arthaud": {
+   "nb_videos": 4,
+   "themes": {
+    "pouvoir-achat": 9.4,
+    "sante": 0,
+    "travail": 38.4,
+    "securite": 0,
+    "immigration": 20.6,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 15.7,
+    "democratie": 0,
+    "campagne": 15.9
+   },
+   "citations": [
+    {
+     "texte": "cette idée de préférence nationale et cet appel au patriotisme, c'est la pire des démagogies et le pire piège dans lequel les travailleurs peuvent tomber.",
+     "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714024700749384993/thumbnail.webp"
+    },
+    {
+     "texte": "Et nous, on voit les ouvriers chinois comme nos frères, comme nos alliés en fait, comme des femmes et des hommes de notre camp.",
+     "url": "https://www.tiktok.com/@nathaliearthaud/video/7715090974015245601",
+     "plateforme": "tiktok",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715090974015245601/thumbnail.webp"
+    },
+    {
+     "texte": "Clairement, nous nous disons qu'il ne faut pas croire dans les promesses électorales que les uns ou les autres font.",
+     "url": "https://www.tiktok.com/@nathaliearthaud/video/7715483274428124455",
+     "plateforme": "tiktok",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715483274428124455/thumbnail.webp"
+    },
+    {
+     "texte": "Donc ça veut dire des augmentations de salaire, ça veut dire un SMIC à 2200 euros net, ça veut dire qu'on les indexe sur les prix.",
+     "url": "https://www.tiktok.com/@nathaliearthaud/video/7715496184948739361",
+     "plateforme": "tiktok",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7715496184948739361/thumbnail.webp"
+    },
+    {
+     "texte": "Ça veut dire que des femmes immigrées qui soignent dans les hôpitaux, dans les EHPAD, elles-mêmes n'auront pas la possibilité de s'y faire soigner.",
+     "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+     "plateforme": "tiktok",
+     "date": "2026-11-30",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714024700749384993/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "ouvriers",
+     "n": 4,
+     "score": 4.83,
+     "extraits": [
+      {
+       "texte": "Ça veut dire que des travailleurs étrangers, des ouvriers immigrés auront le droit demain de porter des sacs de ciment, de se casser le dos en construisant les logements et ils n'auront […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Mais la Chine, c'est des centaines de millions d'ouvriers.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715090974015245601",
+       "date": "2026-12-03",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "travailleurs",
+     "n": 5,
+     "score": 3.93,
+     "extraits": [
+      {
+       "texte": "cette idée de préférence nationale et cet appel au patriotisme, c'est la pire des démagogies et le pire piège dans lequel les travailleurs peuvent tomber.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ça veut dire que des travailleurs étrangers, des ouvriers immigrés auront le droit demain de porter des sacs de ciment, de se casser le dos en construisant les logements et ils n'auront […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "emplois",
+     "n": 3,
+     "score": 3.48,
+     "extraits": [
+      {
+       "texte": "Eux ne sont intéressés que par leur coffre-fort et ils sont prêts à s'attaquer à nos salaires, à nos conditions de travail, à nos emplois.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et pour se faire respecter, pour obtenir de quoi vivre, tout simplement, un salaire correct, une pension de retraite correcte, des droits, des droits quand on se retrouve privé d'emploi, des droits […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715483274428124455",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "travail",
+     "n": 3,
+     "score": 2.63,
+     "extraits": [
+      {
+       "texte": "cette idée de préférence nationale et cet appel au patriotisme, c'est la pire des démagogies et le pire piège dans lequel les travailleurs peuvent tomber.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ça veut dire que des travailleurs étrangers, des ouvriers immigrés auront le droit demain de porter des sacs de ciment, de se casser le dos en construisant les logements et ils n'auront […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "femmes",
+     "n": 2,
+     "score": 3.14,
+     "extraits": [
+      {
+       "texte": "Ça veut dire que des femmes immigrées qui soignent dans les hôpitaux, dans les EHPAD, elles-mêmes n'auront pas la possibilité de s'y faire soigner.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et nous, on voit les ouvriers chinois comme nos frères, comme nos alliés en fait, comme des femmes et des hommes de notre camp.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715090974015245601",
+       "date": "2026-12-03",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "travailler",
+     "n": 2,
+     "score": 3.14,
+     "extraits": [
+      {
+       "texte": "cette idée de préférence nationale et cet appel au patriotisme, c'est la pire des démagogies et le pire piège dans lequel les travailleurs peuvent tomber.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ça veut dire que des travailleurs étrangers, des ouvriers immigrés auront le droit demain de porter des sacs de ciment, de se casser le dos en construisant les logements et ils n'auront […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "droit",
+     "n": 6,
+     "score": 1.64,
+     "extraits": [
+      {
+       "texte": "Et depuis le départ de Franco, ce sera donc la première fois que l'extrême droite participera de nouveau au pouvoir en Espagne.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Ça veut dire que des travailleurs étrangers, des ouvriers immigrés auront le droit demain de porter des sacs de ciment, de se casser le dos en construisant les logements et ils n'auront […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "logement",
+     "n": 2,
+     "score": 2.63,
+     "extraits": [
+      {
+       "texte": "Ça veut dire que des travailleurs étrangers, des ouvriers immigrés auront le droit demain de porter des sacs de ciment, de se casser le dos en construisant les logements et ils n'auront […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et pour se faire respecter, pour obtenir de quoi vivre, tout simplement, un salaire correct, une pension de retraite correcte, des droits, des droits quand on se retrouve privé d'emploi, des droits […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715483274428124455",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "intérêts",
+     "n": 2,
+     "score": 2.63,
+     "extraits": [
+      {
+       "texte": "La seule boussole politique que nous avons à voir, c'est la solidarité au travail et c'est de mener ensemble le combat pour nos intérêts communs",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "C'est de porter en effet la colère et les intérêts des travailleuses et des travailleurs.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715483274428124455",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "vivre",
+     "n": 2,
+     "score": 2.63,
+     "extraits": [
+      {
+       "texte": "Et pour se faire respecter, pour obtenir de quoi vivre, tout simplement, un salaire correct, une pension de retraite correcte, des droits, des droits quand on se retrouve privé d'emploi, des droits […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715483274428124455",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Les objectifs, ils sont très clairs, c'est de pouvoir vivre dignement de son travail.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715496184948739361",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "salaire",
+     "n": 3,
+     "score": 1.87,
+     "extraits": [
+      {
+       "texte": "Eux ne sont intéressés que par leur coffre-fort et ils sont prêts à s'attaquer à nos salaires, à nos conditions de travail, à nos emplois.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et pour se faire respecter, pour obtenir de quoi vivre, tout simplement, un salaire correct, une pension de retraite correcte, des droits, des droits quand on se retrouve privé d'emploi, des droits […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715483274428124455",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "immigrés",
+     "n": 2,
+     "score": 2.3,
+     "extraits": [
+      {
+       "texte": "Ça veut dire que des travailleurs étrangers, des ouvriers immigrés auront le droit demain de porter des sacs de ciment, de se casser le dos en construisant les logements et ils n'auront […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      }
+     ]
+    },
+    {
+     "mot": "retraites",
+     "n": 2,
+     "score": 1.53,
+     "extraits": [
+      {
+       "texte": "Regardez sur la question des retraites.",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7714024700749384993",
+       "date": "2026-11-30",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Et pour se faire respecter, pour obtenir de quoi vivre, tout simplement, un salaire correct, une pension de retraite correcte, des droits, des droits quand on se retrouve privé d'emploi, des droits […]",
+       "url": "https://www.tiktok.com/@nathaliearthaud/video/7715483274428124455",
+       "date": "2026-12-04",
+       "plateforme": "tiktok"
+      }
+     ]
+    }
+   ]
+  },
+  "bouamrane": {
+   "nb_videos": 1,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 0,
+    "democratie": 0,
+    "campagne": 100
+   },
+   "citations": [
+    {
+     "texte": "C'est la raison pour laquelle je soutiens désormais Raphaël Guzman.",
+     "url": "https://www.instagram.com/reel/DgfUP1dNTnq/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfUP1dNTnq/thumbnail.webp"
+    },
+    {
+     "texte": "Je pense à toutes les actrices et les acteurs du monde associatif à nous rejoindre parce qu'aujourd'hui, aujourd'hui, nous sommes en campagne.",
+     "url": "https://www.instagram.com/reel/DgfUP1dNTnq/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfUP1dNTnq/thumbnail.webp"
+    }
+   ],
+   "mots": []
+  },
+  "branco": {
+   "nb_videos": 1,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 0,
+    "securite": 100,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 0,
+    "democratie": 0,
+    "campagne": 0
+   },
+   "citations": [
+    {
+     "texte": "Le droit est l'instrument du politique. Il a toujours servi ceux qui pouvaient se l'offrir.",
+     "url": "https://www.instagram.com/reel/DgilWyehXec/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgilWyehXec/thumbnail.webp"
+    },
+    {
+     "texte": "Ils ont voulu éliminer un avocat. Leur système judiciaire est toujours plus menaçant et écrasant.",
+     "url": "https://www.instagram.com/reel/DgilWyehXec/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgilWyehXec/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "instrument",
+     "n": 2,
+     "score": 4.54,
+     "extraits": [
+      {
+       "texte": "Le droit est l'instrument du politique.",
+       "url": "https://www.instagram.com/reel/DgilWyehXec/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "On a donc décidé de créer un instrument au service du peuple.",
+       "url": "https://www.instagram.com/reel/DgilWyehXec/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "droit",
+     "n": 2,
+     "score": 2.39,
+     "extraits": [
+      {
+       "texte": "Le droit est l'instrument du politique.",
+       "url": "https://www.instagram.com/reel/DgilWyehXec/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Le droit appartient à tout le monde.",
+       "url": "https://www.instagram.com/reel/DgilWyehXec/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "kazib": {
+   "nb_videos": 3,
+   "themes": {
+    "pouvoir-achat": 21.7,
+    "sante": 0,
+    "travail": 12.8,
+    "securite": 0,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 26.2,
+    "logement": 0,
+    "finances": 0,
+    "international": 0,
+    "democratie": 12.8,
+    "campagne": 26.6
+   },
+   "citations": [
+    {
+     "texte": "C'est des pratiques policières et administratives extrêmement graves, c'est la généralisation de méthodes de déportation politique.",
+     "url": "https://www.instagram.com/reel/DgiS8AQOhO2/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgiS8AQOhO2/thumbnail.webp"
+    },
+    {
+     "texte": "L'indexation des salaires sur l'inflation pour éviter d'à chaque fois que le prix augmente, t'es en train de galérer à compter les centimes que t'as dans ta poche.",
+     "url": "https://www.instagram.com/reel/Dgfsry2uCjm/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgfsry2uCjm/thumbnail.webp"
+    },
+    {
+     "texte": "Ça devrait être interdit d'exclure des élèves d'un lycée. C'est tuer leur avenir.",
+     "url": "https://www.instagram.com/reel/DgfdwivOUgv/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgfdwivOUgv/thumbnail.webp"
+    },
+    {
+     "texte": "Parce que oui les amis on a peur de l'extrême droite mais je vous assure que l'extrême droite elle a encore plus peur de nous.",
+     "url": "https://www.instagram.com/reel/Dgfsry2uCjm/",
+     "plateforme": "instagram",
+     "date": "2026-12-03",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/Dgfsry2uCjm/thumbnail.webp"
+    },
+    {
+     "texte": "On voit une fois de plus à quel point le gouvernement, en réalité, il est complice de l'extrême droite qui lui pave la route",
+     "url": "https://www.instagram.com/reel/DgiS8AQOhO2/",
+     "plateforme": "instagram",
+     "date": "2026-12-04",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/instagram/DgiS8AQOhO2/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "lycée",
+     "n": 3,
+     "score": 4.85,
+     "extraits": [
+      {
+       "texte": "Le gouvernement, il a parlé de presque 3000 procédures disciplinaires dans les lycées.",
+       "url": "https://www.instagram.com/reel/DgfdwivOUgv/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Parce que c'est ça, l'exclusion d'un lycée, c'est pire qu'une sanction pénale",
+       "url": "https://www.instagram.com/reel/DgfdwivOUgv/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "liberté",
+     "n": 2,
+     "score": 4.52,
+     "extraits": [
+      {
+       "texte": "c'est une atteinte évidemment à la liberté académique, à la liberté d'expression, c'est la répression d'un militant politique important et installé",
+       "url": "https://www.instagram.com/reel/DgiS8AQOhO2/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "élèves",
+     "n": 2,
+     "score": 4.52,
+     "extraits": [
+      {
+       "texte": "On sait qu'il y a déjà plus de 400 élèves qui ont été exclus, exclus de leur bahut.",
+       "url": "https://www.instagram.com/reel/DgfdwivOUgv/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Ça devrait être interdit d'exclure des élèves d'un lycée.",
+       "url": "https://www.instagram.com/reel/DgfdwivOUgv/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "exclus",
+     "n": 2,
+     "score": 4.52,
+     "extraits": [
+      {
+       "texte": "On sait qu'il y a déjà plus de 400 élèves qui ont été exclus, exclus de leur bahut.",
+       "url": "https://www.instagram.com/reel/DgfdwivOUgv/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Parce que c'est ça, l'exclusion d'un lycée, c'est pire qu'une sanction pénale",
+       "url": "https://www.instagram.com/reel/DgfdwivOUgv/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "extrême droite",
+     "n": 3,
+     "score": 2.91,
+     "extraits": [
+      {
+       "texte": "C'est des pratiques policières et administratives extrêmement graves, c'est la généralisation de méthodes de déportation politique.",
+       "url": "https://www.instagram.com/reel/DgiS8AQOhO2/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "On voit une fois de plus à quel point le gouvernement, en réalité, il est complice de l'extrême droite qui lui pave la route",
+       "url": "https://www.instagram.com/reel/DgiS8AQOhO2/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "peur",
+     "n": 2,
+     "score": 3.42,
+     "extraits": [
+      {
+       "texte": "Parce que oui les amis on a peur de l'extrême droite mais je vous assure que l'extrême droite elle a encore plus peur de nous.",
+       "url": "https://www.instagram.com/reel/Dgfsry2uCjm/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "salaire",
+     "n": 2,
+     "score": 1.68,
+     "extraits": [
+      {
+       "texte": "Nous on pense que discuter par exemple de la baisse du temps de travail, de porter une revendication qui nous, nous tient à cœur, c'est celle de 28 heures, sans diminution de […]",
+       "url": "https://www.instagram.com/reel/Dgfsry2uCjm/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "L'indexation des salaires sur l'inflation pour éviter d'à chaque fois que le prix augmente, t'es en train de galérer à compter les centimes que t'as dans ta poche.",
+       "url": "https://www.instagram.com/reel/Dgfsry2uCjm/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    },
+    {
+     "mot": "droit",
+     "n": 3,
+     "score": 1.14,
+     "extraits": [
+      {
+       "texte": "On voit une fois de plus à quel point le gouvernement, en réalité, il est complice de l'extrême droite qui lui pave la route",
+       "url": "https://www.instagram.com/reel/DgiS8AQOhO2/",
+       "date": "2026-12-04",
+       "plateforme": "instagram"
+      },
+      {
+       "texte": "Parce que oui les amis on a peur de l'extrême droite mais je vous assure que l'extrême droite elle a encore plus peur de nous.",
+       "url": "https://www.instagram.com/reel/Dgfsry2uCjm/",
+       "date": "2026-12-03",
+       "plateforme": "instagram"
+      }
+     ]
+    }
+   ]
+  },
+  "philippot": {
+   "nb_videos": 1,
+   "themes": {
+    "pouvoir-achat": 0,
+    "sante": 0,
+    "travail": 65.1,
+    "securite": 34.9,
+    "immigration": 0,
+    "ecologie": 0,
+    "education": 0,
+    "logement": 0,
+    "finances": 0,
+    "international": 0,
+    "democratie": 0,
+    "campagne": 0
+   },
+   "citations": [
+    {
+     "texte": "Et là regardez le déploiement de l'ordre pour des paysans qui défendent simplement l'agriculture française.",
+     "url": "https://www.tiktok.com/@florianphilippot/video/7714313863658802465",
+     "plateforme": "tiktok",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714313863658802465/thumbnail.webp"
+    },
+    {
+     "texte": "Mais je pense qu'il ne faut plus traiter comme ça les paysans français",
+     "url": "https://www.tiktok.com/@florianphilippot/video/7714313863658802465",
+     "plateforme": "tiktok",
+     "date": "2026-12-01",
+     "vignette": "https://social-catalog-static.oriane.xyz/oriane-contents/tiktok/7714313863658802465/thumbnail.webp"
+    }
+   ],
+   "mots": [
+    {
+     "mot": "paysans",
+     "n": 2,
+     "score": 6.76,
+     "extraits": [
+      {
+       "texte": "Et là regardez le déploiement de l'ordre pour des paysans qui défendent simplement l'agriculture française.",
+       "url": "https://www.tiktok.com/@florianphilippot/video/7714313863658802465",
+       "date": "2026-12-01",
+       "plateforme": "tiktok"
+      },
+      {
+       "texte": "Mais je pense qu'il ne faut plus traiter comme ça les paysans français",
+       "url": "https://www.tiktok.com/@florianphilippot/video/7714313863658802465",
+       "date": "2026-12-01",
+       "plateforme": "tiktok"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
