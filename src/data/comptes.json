@@ -2,7 +2,7 @@
  "_meta": {
   "regle": "Comptes OFFICIELS uniquement (vérifiés ou liés depuis le site de campagne). Chaque compte doit être validé par un humain (\"valide\": true) avant d'être utilisé par le job hebdo.",
   "perimetre": "Tous les candidats déclarés ayant un compte officiel actif (règle adoptée le 14/11/2026). 1 recherche Oriane par candidat et par semaine.",
-  "derniere_recherche_comptes": "2026-11-14"
+  "derniere_recherche_comptes": "2026-12-14"
  },
  "comptes": {
   "attal": [
@@ -122,9 +122,9 @@
    {
     "plateforme": "instagram",
     "handle": "natachapolony2027",
-    "oriane_id": null,
+    "oriane_id": "prf_1d6441faa7234ea37313869bc051",
     "valide": true,
-    "note": "Compte de campagne confirmé par Lucas le 14/11/2026 ; pas encore indexé par Oriane (plateforme à confirmer)."
+    "note": "Compte de campagne confirmé par Lucas le 14/11/2026 ; indexé par Oriane (instagram) le 23/11/2026."
    }
   ],
   "arthaud": [
@@ -170,7 +170,14 @@
   ],
   "delmur": [],
   "dubuisson": [],
-  "dupont-aignan": [],
+  "dupont-aignan": [
+   {
+    "plateforme": "tiktok",
+    "handle": "dupontaignannicolas",
+    "oriane_id": "prf_9133d299de17185e0c672970f41d",
+    "valide": false
+   }
+  ],
   "durif": [
    {
     "plateforme": "tiktok",
@@ -203,7 +210,14 @@
   "markovic": [],
   "mathieu": [],
   "mikolajczak": [],
-  "mlekuz": [],
+  "mlekuz": [
+   {
+    "plateforme": "instagram",
+    "handle": "trajectoire.2027",
+    "oriane_id": "prf_25f5889c112e8f6a845ba77e13c6",
+    "valide": false
+   }
+  ],
   "philippot": [
    {
     "plateforme": "tiktok",
